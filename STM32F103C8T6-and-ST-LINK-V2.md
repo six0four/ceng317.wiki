@@ -101,6 +101,9 @@ See [Upload methods](https://github.com/stm32duino/wiki/wiki/Upload-methods) for
 [[/img/UploadMethod.png|alt="Upload Method"]]
 
 # Examples
+Need to run
+https://github.com/rogerclarkmelbourne/Arduino_STM32/blob/master/drivers/win/install_STM_COM_drivers.bat
+Both BOOT jumpers are on the 0 side (versus 1)
 [Blink](img/SelectBlinkExample.png)   
 [Upload](img/Upload.png)   
 
