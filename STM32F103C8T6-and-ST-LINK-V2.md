@@ -4,19 +4,8 @@ based on [https://github.com/stm32duino/wiki/wiki/Getting-Started](https://githu
 
 # Install Arduino.cc IDE
 Download and install [Arduino software (IDE)](https://www.arduino.cc/en/Main/Software) for the required OS.
+Version 1.6.9 is already installed in the lab.
 ([Windows](https://www.arduino.cc/en/Guide/Windows), [Linux](https://www.arduino.cc/en/Guide/linux) or [Mac](https://www.arduino.cc/en/Guide/MacOSX) instructions)
-
-## About Boards manager concept
-Arduino.cc IDE allows to add easily new board thanks the "**Boards Managers**".
-More information about "**Boards Managers**" is available on Arduino.cc official website:
-
-[Installing additional Arduino Cores](https://www.arduino.cc/en/guide/cores)
-
-The corresponding STM32 cores packages are provided thanks to:
-
-https://github.com/stm32duino/BoardManagerFiles
-
-Follow the below steps to get STM32 boards installed to your Arduino IDE.
 
 # Add STM32 boards support to Arduino
 This is the needed step to get STM32 targets added to Arduino.
@@ -32,6 +21,8 @@ The "**Preferences**" dialog will open, then add the following link to the "*Add
 
 https://github.com/stm32duino/BoardManagerFiles/raw/master/STM32/package_stm_index.json
 
+[alternate](http://dan.drown.org/stm32duino/package_STM32duino_index.json)
+
 Click "**Ok**"
 
 2- Click on "**Tools**" menu and then "**Boards > Boards Manager**"
@@ -44,7 +35,7 @@ Select "**Contributed**" type.
 
 [[img/boardsmanager.png|alt="BoardsManager dialog"]]
 
-Select the "**STM32 Cores**" and click on install.
+Select the "**STM32 Cores**" and click on install VERSION 1.5.0 (takes some time).
 
 [[img/boardsmanager2.png|alt="BoardsManager dialog"]]
 
@@ -52,11 +43,11 @@ After installation is complete an "*INSTALLED*" tag appears next to the core nam
 
 You can close the Board Manager.
 
-[[img/boardslist.png|alt="Boards list"]]
-
 Now you can find the STM32 boards package in the "**Board**" menu.
 
-Select the desired boards series: _Nucleo-64 / Nucleo-144 / Discovery_
+[[img/boardslist.png|alt="Boards list"]]
+
+Select the desired boards series: Blue pill
 
 [[img/boardslist2.png|alt="Boards list2"]]
 
@@ -94,9 +85,9 @@ b. Then from the "**Tools > Nucleo 64 boards**" menu, select the [Nucleo L476RG]
 
 3. Select the serial port from the "**Tools > Port**" menu
 
-    * On Mac, it's something like _/dev/tty.usbmodem-1511_.
     * On Windows, it's often the highest-numbered COM port. In this example, it's _COM5_
     * On Linux, it's something like _/dev/ttyACM0_.
+    * On Mac, it's something like _/dev/tty.usbmodem-1511_.
 
     (Or unplug the board, check the menu, and then plug the board and check what new port appears)
 
@@ -110,8 +101,10 @@ See [Upload methods](https://github.com/stm32duino/wiki/wiki/Upload-methods) for
 [[/img/UploadMethod.png|alt="Upload Method"]]
 
 # Examples
-[Blink](img/SelectBlinkExample.png)
-[Upload](img/Upload.png)
-Future work:
-[Oscilloscope](img/PWM_Freq.png)
-[Firmata](img/SelectSpecificExample.png)
+[Blink](img/SelectBlinkExample.png)   
+[Upload](img/Upload.png)   
+
+# Future work:
+[STLink Software](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html)   
+[Oscilloscope](img/PWM_Freq.png)   
+[Firmata](img/SelectSpecificExample.png)   
