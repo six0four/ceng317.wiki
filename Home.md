@@ -1,1 +1,3 @@
-Welcome to the ceng317 wiki!
+There are many ways to program a STM32F103C8T6 development board. Let us start with the most straightforward [STM32F103C8T6 and ST LINK V2](https://github.com/six0four/ceng317/wiki/STM32F103C8T6-and-ST-LINK-V2) and expand in the future. Other methods:
+[STM32duino blink example](https://github.com/stm32duino/wiki/wiki/Blink-example)
+[Using blue pill stm32f103c8t6 as st-link](https://hackaday.io/project/158262-using-blue-pill-stm32f103c8t6-as-st-link)
