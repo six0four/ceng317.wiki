@@ -104,10 +104,12 @@ See [Upload methods](https://github.com/stm32duino/wiki/wiki/Upload-methods) for
 Need to run
 https://github.com/rogerclarkmelbourne/Arduino_STM32/blob/master/drivers/win/install_STM_COM_drivers.bat
 Both BOOT jumpers are on the 0 side (versus 1)
-[Blink](img/SelectBlinkExample.png)   
+[On very rare occasions uploading fails. In this situation I have to move BOOT0 jumper to 1 and upload the sketch. Binaries do not run when BOOT0 is set to 1 therefore I move it back. There are also very rare occasions when blue pill does not reset after upload. I have to push the reset button.](https://www.onetransistor.eu/2017/11/stm32-bluepill-arduino-ide.html)
+[Blink int led=PC13](img/SelectBlinkExample.png)   
 [Upload](img/Upload.png)   
 
 # Future work:
 [STLink Software](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html)   
+[STLink Driver](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html)   
 [Oscilloscope](img/PWM_Freq.png)   
 [Firmata](img/SelectSpecificExample.png)   
