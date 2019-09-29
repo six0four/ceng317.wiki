@@ -1,5 +1,6 @@
-There are many ways to program a STM32F103C8T6 development board. Let us start with the most straightforward and expand in the future:   
-[STM32F103C8T6 and ST LINK V2](https://github.com/six0four/ceng317/wiki/STM32F103C8T6-and-ST-LINK-V2) 
+There are many ways to program a STM32F103C8T6 development board. Let us start with the most straightforward and expand in the future: 
+1. [STM32F103C8T6 and ST LINK V2](https://github.com/six0four/ceng317/wiki/STM32F103C8T6-and-ST-LINK-V2)   
+2. [STM32duino bootloader - i.e. just a micro USB cable](https://github.com/six0four/ceng317/wiki/STM32duino-bootloader)
 Other methods:   
 1. [STM32duino blink example](https://github.com/stm32duino/wiki/wiki/Blink-example)   
 2. [Using blue pill stm32f103c8t6 as st-link](https://hackaday.io/project/158262-using-blue-pill-stm32f103c8t6-as-st-link)   
