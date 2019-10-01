@@ -4,3 +4,4 @@ There are many ways to program a STM32F103C8T6 development board. Let us start w
 Other methods:   
 1. [STM32duino blink example](https://github.com/stm32duino/wiki/wiki/Blink-example)   
 2. [Using blue pill stm32f103c8t6 as st-link](https://hackaday.io/project/158262-using-blue-pill-stm32f103c8t6-as-st-link)   
+3. [6 different IDEs](https://hackaday.io/page/3033-6-ides-to-debug-the-2-stm32-bluepill)
