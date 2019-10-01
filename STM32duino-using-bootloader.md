@@ -1,5 +1,7 @@
 # Getting Started with STM32duino bootloader    
-It is possible that your board came with the bootloader installed (or that you have used the STLink/[Upload utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html)/[STLink Driver](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html)  or a serial debugging connection to upload it). In this case you may be able to just use a micro USB cable. Just note that as per [this post](https://www.onetransistor.eu/2017/11/stm32-bluepill-arduino-ide.html) that although if you prefer to use the micro USB port to upload software to board installing the bootloader is the way to go but it is not as reliable as using, say, a programmer.
+It is possible that your board came with the bootloader installed (or that you completed [loading the bootloader](https://github.com/six0four/ceng317/wiki/STM32duino-loading-bootloader))
+
+  or a serial debugging connection to upload it). In this case you may be able to just use a micro USB cable. Just note that as per [this post](https://www.onetransistor.eu/2017/11/stm32-bluepill-arduino-ide.html) that although if you prefer to use the micro USB port to upload software to board installing the bootloader is the way to go but it is not as reliable as using, say, a programmer.
 # Install Arduino.cc IDE
 Download and install [Arduino software (IDE)](https://www.arduino.cc/en/Main/Software) for the required OS.
 Version 1.6.9 is already installed in the lab.
@@ -66,12 +68,12 @@ In this set of instructions we are using the STMduino bootloader.
 
 # Examples
 Select the blink example   
-[[img/SelectBlinkExample.png|alt="Blink int led=PC13"]] 
-[[img/blinkbuiltin.png|alt="Blink int led=PC13"]] 
-Add int led=PC13 and change LED_BUILTIN to led:   
+[[img/SelectBlinkExample.png|alt="Blink int led=PC13"]]   
+[[img/blinkbuiltin.png|alt="Blink int led=PC13"]]   
+Add int led=PC13; and change LED_BUILTIN to led:   
 [[img/blinkpc13.png|alt="Blink int led=PC13"]]    
 Upload   
-[[img/Upload.png|alt="Blink int led=PC13"]] 
+[[img/Upload.png|alt="Blink int led=PC13"]]   
 [[img/blinkpc13uploaded.png|alt="Blink int led=PC13"]]   
 
 # Future work:

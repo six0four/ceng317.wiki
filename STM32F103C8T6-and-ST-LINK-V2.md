@@ -52,7 +52,7 @@ Now you can find the STM32 boards package in the "**Board**" menu. Select the de
 
 ## Extra step
 
-To upload through SWD (STLink), Serial or DFU, [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) needs to be installed. See [Upload methods](https://github.com/stm32duino/wiki/wiki/Upload-methods#stm32cubeprogrammer).
+To upload through SWD (STLink), Serial or DFU, [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html), ST-LINK Utility, or alternate needs to be installed for the [STLink Driver](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html) and command line interface to be loaded. See [Upload methods](https://github.com/stm32duino/wiki/wiki/Upload-methods#stm32cubeprogrammer).
 
 # Configuring IDE 
 Connect the ST LINK V2 or similar to the board (note that the pinouts on clones are not all the same).
@@ -63,14 +63,14 @@ Depending of the board, several upload methods could be proposed, thanks the "**
 [[/img/UploadMethod.png|alt="Upload Method"]]
 
 # Examples
-Select the blink example    
-[Blink int led=PC13](img/SelectBlinkExample.png)   
-[Blink int led=PC13](img/blinkbuiltin.png)
-Add int led=PC13 and change LED_BUILTIN to led:   
-[Blink int led=PC13](img/blinkpc13.png)   
-Upload 
-[Upload](img/Upload.png)   
-[Blink int led=PC13](img/blinkpc13uploaded.png)   
+Select the blink example   
+[[img/SelectBlinkExample.png|alt="Blink int led=PC13"]]   
+[[img/blinkbuiltin.png|alt="Blink int led=PC13"]]   
+Add int led=PC13; and change LED_BUILTIN to led:   
+[[img/blinkpc13.png|alt="Blink int led=PC13"]]    
+Upload   
+[[img/Upload.png|alt="Blink int led=PC13"]]   
+[[img/blinkpc13uploaded.png|alt="Blink int led=PC13"]]  
 
 # Future work:
 Need to run
