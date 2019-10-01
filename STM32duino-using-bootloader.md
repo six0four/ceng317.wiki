@@ -70,7 +70,7 @@ In this set of instructions we are using the STMduino bootloader.
 Select the blink example   
 [[img/SelectBlinkExample.png|alt="Blink int led=PC13"]]   
 [[img/blinkbuiltin.png|alt="Blink int led=PC13"]]   
-*Add int led=PC13; and change LED_BUILTIN to led in 3 places*   
+**Add int led=PC13; and change LED_BUILTIN to led in 3 places**   
 [[img/blinkpc13.png|alt="Blink int led=PC13"]]    
 Upload   
 [[img/Upload.png|alt="Blink int led=PC13"]]   
