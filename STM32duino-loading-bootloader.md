@@ -14,19 +14,19 @@ Download the [STM32 ST-LINK Utility](https://www.st.com/content/st_com/en/produc
 [[img/DeviceDriverInstallationReady.png|alt=DialogBox]]
 # Run the STM32 ST-LINK Utility
 Select File -> Open   
-[[img/STM-LINKOpenfile.png|alt=DialogBox]]
+[[img/ST-LINKOpenfile.png|alt=DialogBox]]
 Open generic_boot20_pc13.bin   
-[[img/STM-LINKOpened.png|alt=DialogBox]]
+[[img/ST-LINKOpened.png|alt=DialogBox]]
 Connect the ST LINK V2 or similar to the board (note that the pinouts on clones are not all the same).
 ![The blue pill and associated clones](https://raw.githubusercontent.com/six0four/ceng317/master/images/stm32f103c8t6.jpg)
 Plug the ST LINK V2 or similar into the computer and select Target -> Program & Verify
-[[img/STM-LINKProgram.png|alt=DialogBox]]
+[[img/ST-LINKProgram.png|alt=DialogBox]]
 Select Start:
-[[img/STM-LINKStart.png|alt=DialogBox]]
-[[img/STM-LINKChecksum.png|alt=DialogBox]]
+[[img/ST-LINKStart.png|alt=DialogBox]]
+[[img/ST-LINKChecksum.png|alt=DialogBox]]
 Click on disconnect:
-[[img/STM-LINKDisconnect.png|alt=DialogBox]]
+[[img/ST-LINKDisconnect.png|alt=DialogBox]]
 Eject the USB device.
-[[img/STM-LINKEject.png|alt=DialogBox]]
+[[img/ST-LINKEject.png|alt=DialogBox]]
 Disconnect the ST LINK V2 or similar from the computer.
 Continue at [STM32duino using bootloader](https://github.com/six0four/ceng317/wiki/STM32duino-using-bootloader).
