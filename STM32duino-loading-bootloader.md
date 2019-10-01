@@ -21,7 +21,7 @@ Connect the ST LINK V2 or similar to the board (note that the pinouts on clones 
 ![The blue pill and associated clones](https://raw.githubusercontent.com/six0four/ceng317/master/images/stm32f103c8t6.jpg)
 Plug the ST LINK V2 or similar into the computer and select Target -> Program & Verify
 [[img/ST-LINKProgram.png|alt=DialogBox]]
-Select Start:
+Select Start:   
 [[img/ST-LINKStart.png|alt=DialogBox]]
 [[img/ST-LINKChecksum.png|alt=DialogBox]]
 Click on disconnect:

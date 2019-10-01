@@ -19,7 +19,6 @@ Click on "**File**" menu and then "**Preferences**".
 The "**Preferences**" dialog will open, then add the following link to the "*Additional Boards Managers URLs*" field:
 
 [http://dan.drown.org/stm32duino/package_STM32duino_index.json](http://dan.drown.org/stm32duino/package_STM32duino_index.json)
-)
 
 [[img/BoardDanjson.png|alt=Preferences]]
 
@@ -48,7 +47,7 @@ Now you can find the STM32 boards package in the "**Board**" menu. Select the de
 
 [[img/BoardsSTM32F1xx.png|alt="Boards list"]]
 
-1. Connect a board to the computer USB port via a micro USB cable. 
+1. Connect the board to the computer USB port via a micro USB cable. (Be sure not to connect the programmer at the same time to a power source.)
 
 2. Select the serial port from the "**Tools > Port**" menu
 
@@ -66,14 +65,14 @@ Depending of the board, several upload methods could be proposed, thanks the "**
 In this set of instructions we are using the STMduino bootloader.
 
 # Examples
-Select the blink example    
-[Blink int led=PC13](img/SelectBlinkExample.png)   
-[Blink int led=PC13](img/blinkbuiltin.png)
+Select the blink example   
+[[img/SelectBlinkExample.png|alt="Blink int led=PC13"]] 
+[[img/blinkbuiltin.png|alt="Blink int led=PC13"]] 
 Add int led=PC13 and change LED_BUILTIN to led:   
-[Blink int led=PC13](img/blinkpc13.png)   
-Upload 
-[Upload](img/Upload.png)   
-[Blink int led=PC13](img/blinkpc13uploaded.png)   
+[[img/blinkpc13.png|alt="Blink int led=PC13"]]    
+Upload   
+[[img/Upload.png|alt="Blink int led=PC13"]] 
+[[img/blinkpc13uploaded.png|alt="Blink int led=PC13"]]   
 
 # Future work:
   Need to run
