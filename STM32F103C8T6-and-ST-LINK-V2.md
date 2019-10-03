@@ -1,9 +1,9 @@
 # Getting Started with STM32F103C8T6 and ST LINK V2 
 based on [https://github.com/stm32duino/wiki/wiki/Getting-Started](https://github.com/stm32duino/wiki/wiki/Getting-Started)   
-If you have the below two items and are working on a lab computer, proceed with the 3 steps of:
-1. [Adding STM32 board support to the Arduino.cc IDE](#Adding-STM32-board-support-to-the-Arduino.cc-IDE),    
-2. [Installing STM32 and STM32duino drivers](installing-stm32-and-stm32duino-drivers); and,   
-3. [Uploading the blink code](uploading-the-blink-code).
+If you have the two items pictured below and are working on a lab computer, proceed with the 3 steps of:
+1. [Adding STM32 board support to the Arduino.cc IDE](#adding-stm32-board-support-to-the-arduino.cc-ide),    
+2. [Installing STM32 and STM32duino drivers](#installing-stm32-and-stm32duino-drivers); and,   
+3. [Uploading the blink code](#uploading-the-blink-code).
 ![The blue pill and associated clones](https://raw.githubusercontent.com/six0four/ceng317/master/images/stm32f103c8t6.jpg)
 
 # Adding STM32 board support to Arduino the Arduino.cc IDE
@@ -35,7 +35,7 @@ If you have the below two items and are working on a lab computer, proceed with 
 
 8. Select "**Contributed**" type.
 
-9. Scroll down and select the "**STM32F1xx**" and click on install (takes some time, use this time to install the drivers and then return to here).
+9. Scroll down and select the "**STM32F1xx**" and click on install (takes some time, use this time to [install the STM32 and STM32duino drivers](#installing-stm32-and-stm32duino-drivers) and then return to continue here).
 
 [[img/ContributedSTM32F1xx.png|alt="BoardsManager dialog"]]
 
@@ -47,31 +47,55 @@ If you have the below two items and are working on a lab computer, proceed with 
 
 [[img/BoardsSTM32F1xx.png|alt="Boards list"]]
 
-# Installing STM32 and STM32duino drivers
-
-1. For the [STLink Utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) and the [STLink Driver](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html) you will need to create a free account to download and install them. Do so as long as you find the license agreements, etc. acceptable. For the driver notice that the readme.txt says "To install the driver, run stlink_winusb_install.bat in administrator mode, before connecting any ST-Link to the PC."
-
-# Uploading the blink code 
-Connect the ST LINK V2 or similar to the board (note that the pinouts on clones are not all the same).
-![The blue pill and associated clones](https://raw.githubusercontent.com/six0four/ceng317/master/images/stm32f103c8t6.jpg)
-Plug the ST LINK V2 or similar into the computer and select Tools -> Upload methods
+13. Select Tools -> Upload methods -> STLink
 Depending of the board, several upload methods could be proposed, thanks the "**Tools > Upload Method**" menu.
 
 [[/img/UploadMethod.png|alt="Upload Method"]]
 
-Select the blink example   
+# Installing STM32 and STM32duino drivers
+
+1. For the [STLink Utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) and the [STLink Driver](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html) you will need to create a free account to download and install them. Do so as long as you find the license agreements, etc. acceptable.
+2. Install the STM32 ST-LINK Utility:   
+[[img/InstallShieldComplete.png|alt="Drivers Dialog"]]
+3. Proceed with the device driver installation:   
+[[img/DeviceDriverWelcome.png|alt="Drivers Dialog"]]
+4. Confirm that you would like to install the device software:   
+[[img/WindowsSecuritySTM.png|alt="Drivers Dialog"]]
+5. Click on finish:
+[[img/DeviceDriverComplete.png|alt="Drivers Dialog"]]
+6. For the driver notice that the readme.txt says "To install the driver, run stlink_winusb_install.bat in administrator mode, before connecting any ST-Link to the PC." So run the stlink_winusb_install batch file:   
+[[img/InstallSTlink.png|alt="Drivers Dialog"]]
+7. Download the [STM32duino drivers](https://github.com/rogerclarkmelbourne/Arduino_STM32/):   
+[[img/DriversDownload.png|alt="Drivers Dialog"]]
+8. Extract the download:   
+[[img/ExtractDownload.png|alt="Drivers Dialog"]]
+9. Keep the download:   
+[[img/KeepDownload.png|alt="Drivers Dialog"]]
+10. Install the drivers:   
+[[img/InstallDrivers.png|alt="Drivers Dialog"]]
+11. Press any key to continue . . .    
+[[img/DFUdriver.png|alt="Drivers Dialog"]]
+12. Install the COM driver:   
+[[img/InstallCOMDrivers.png|alt="Drivers Dialog"]]
+13. Press any key to continue . . .    
+[[img/STMdriver.png|alt="Drivers Dialog"]]
+
+# Uploading the blink code 
+1. Connect the ST LINK V2 or similar to the board (note that the pinouts on clones are not all the same). Then plug the ST LINK V2 or similar into the computer. 
+![The blue pill and associated clones](https://raw.githubusercontent.com/six0four/ceng317/master/images/stm32f103c8t6.jpg)
+2. Select the blink example:   
 [[img/SelectBlinkExample.png|alt="Blink int led=PC13"]]   
-[[img/blinkbuiltin.png|alt="Blink int led=PC13"]]   
-Add int led=PC13; and change LED_BUILTIN to led:   
-[[img/blinkpc13.png|alt="Blink int led=PC13"]]    
-Upload   
+3. It will likely appear with code to blink pin 13:
+[[img/13noPC.png|alt="Blink int led=PC13"]]   
+4. We need to specify that it is on Port C by adding PC in front of the 13:
+[[img/AddPCto13.png|alt="Blink int led=PC13"]]    
+5. Click on upload:   
 [[img/Upload.png|alt="Blink int led=PC13"]]   
+6. If sucessfully uploaded the application should start and the green LED should blink at the rate controlled by the code.   
 [[img/blinkpc13uploaded.png|alt="Blink int led=PC13"]]  
 
 # Future work:
-Need to run
-https://github.com/rogerclarkmelbourne/Arduino_STM32/blob/master/drivers/win/install_STM_COM_drivers.bat
-Both BOOT jumpers are on the 0 side (versus 1)
+Both BOOT jumpers are on the 0 side (versus 1).   
 [On very rare occasions uploading fails. In this situation I have to move BOOT0 jumper to 1 and upload the sketch. Binaries do not run when BOOT0 is set to 1 therefore I move it back. There are also very rare occasions when blue pill does not reset after upload. I have to push the reset button.](https://www.onetransistor.eu/2017/11/stm32-bluepill-arduino-ide.html)    
 [Oscilloscope](img/PWM_Freq.png)   
 [Firmata](img/SelectSpecificExample.png)   
