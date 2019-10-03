@@ -55,6 +55,7 @@ Depending of the board, several upload methods could be proposed, thanks the "**
 # Installing STM32 and STM32duino drivers
 
 1. For the [STLink Utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) and the [STLink Driver](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html) you will need to create a free account to download and install them. Do so as long as you find the license agreements, etc. acceptable.
+[[img/CreateAccount.png|alt="Drivers Dialog"]]
 2. Install the STM32 ST-LINK Utility via STM32 ST-LINK Utility v4.2.0 setup.exe and click on Next >   
 [[img/WelcomeWizard.png|alt="Drivers Dialog"]]
 3. Select Yes as long as you find the license agreements, etc. acceptable.
