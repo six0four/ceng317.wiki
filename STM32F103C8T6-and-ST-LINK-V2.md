@@ -55,29 +55,41 @@ Depending of the board, several upload methods could be proposed, thanks the "**
 # Installing STM32 and STM32duino drivers
 
 1. For the [STLink Utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) and the [STLink Driver](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html) you will need to create a free account to download and install them. Do so as long as you find the license agreements, etc. acceptable.
-2. Install the STM32 ST-LINK Utility:   
+2. Install the STM32 ST-LINK Utility via STM32 ST-LINK Utility v4.2.0 setup.exe and click on Next >   
+[[img/WelcomeWizard.png|alt="Drivers Dialog"]]
+3. Select Yes as long as you find the license agreements, etc. acceptable.
+[[img/LicenseWizard.png|alt="Drivers Dialog"]]
+4. Confirm the Destination Location Next >
+[[img/LocationWizard.png|alt="Drivers Dialog"]]
+5. Click on Finish:
 [[img/InstallShieldComplete.png|alt="Drivers Dialog"]]
-3. Proceed with the device driver installation:   
+6. Proceed with the device driver installation Next >   
 [[img/DeviceDriverWelcome.png|alt="Drivers Dialog"]]
-4. Confirm that you would like to install the device software:   
+7. Confirm that you would like to install the device software:   
 [[img/WindowsSecuritySTM.png|alt="Drivers Dialog"]]
-5. Click on finish:
+8. Click on Finish:
 [[img/DeviceDriverComplete.png|alt="Drivers Dialog"]]
-6. For the driver notice that the readme.txt says "To install the driver, run stlink_winusb_install.bat in administrator mode, before connecting any ST-Link to the PC." So run the stlink_winusb_install batch file:   
+9. For the driver notice that the readme.txt says "To install the driver, run stlink_winusb_install.bat in administrator mode, before connecting any ST-Link to the PC." So run the stlink_winusb_install batch file:   
 [[img/InstallSTlink.png|alt="Drivers Dialog"]]
-7. Download the [STM32duino drivers](https://github.com/rogerclarkmelbourne/Arduino_STM32/):   
+10. Proceed with the device driver installation Next >   
+[[img/DeviceDriverWelcome.png|alt="Drivers Dialog"]]
+11. Confirm that you would like to install the device software:   
+[[img/WindowsSecurityUSB.png|alt="Drivers Dialog"]]
+12. Click on Finish:
+[[img/DeviceDriverComplete.png|alt="Drivers Dialog"]]
+13. Download the [STM32duino drivers](https://github.com/rogerclarkmelbourne/Arduino_STM32/):   
 [[img/DriversDownload.png|alt="Drivers Dialog"]]
-8. Extract the download:   
+14. Extract the download:   
 [[img/ExtractDownload.png|alt="Drivers Dialog"]]
-9. Keep the download:   
+15. Keep the download:   
 [[img/KeepDownload.png|alt="Drivers Dialog"]]
-10. Install the drivers:   
+16. Install the drivers:   
 [[img/InstallDrivers.png|alt="Drivers Dialog"]]
-11. Press any key to continue . . .    
+17. Press any key to continue . . .    
 [[img/DFUdriver.png|alt="Drivers Dialog"]]
-12. Install the COM driver:   
+18. Install the COM driver:   
 [[img/InstallCOMDrivers.png|alt="Drivers Dialog"]]
-13. Press any key to continue . . .    
+19. Press any key to continue . . .    
 [[img/STMdriver.png|alt="Drivers Dialog"]]
 
 # Uploading the blink code 
