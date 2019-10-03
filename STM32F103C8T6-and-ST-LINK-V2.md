@@ -62,13 +62,13 @@ Depending of the board, several upload methods could be proposed, thanks the "**
 [[img/LicenseWizard.png|alt="Drivers Dialog"]]
 4. Confirm the Destination Location Next >
 [[img/LocationWizard.png|alt="Drivers Dialog"]]
-5. Click on Finish:
+5. Click on Finish:   
 [[img/InstallShieldComplete.png|alt="Drivers Dialog"]]
 6. Proceed with the device driver installation Next >   
 [[img/DeviceDriverWelcome.png|alt="Drivers Dialog"]]
 7. Confirm that you would like to install the device software:   
 [[img/WindowsSecuritySTM.png|alt="Drivers Dialog"]]
-8. Click on Finish:
+8. Click on Finish:   
 [[img/DeviceDriverComplete.png|alt="Drivers Dialog"]]
 9. For the driver notice that the readme.txt says "To install the driver, run stlink_winusb_install.bat in administrator mode, before connecting any ST-Link to the PC." So run the stlink_winusb_install batch file:   
 [[img/InstallSTlink.png|alt="Drivers Dialog"]]
@@ -76,7 +76,7 @@ Depending of the board, several upload methods could be proposed, thanks the "**
 [[img/DeviceDriverWelcome.png|alt="Drivers Dialog"]]
 11. Confirm that you would like to install the device software:   
 [[img/WindowsSecurityUSB.png|alt="Drivers Dialog"]]
-12. Click on Finish:
+12. Click on Finish:   
 [[img/DeviceDriverComplete.png|alt="Drivers Dialog"]]
 13. Download the [STM32duino drivers](https://github.com/rogerclarkmelbourne/Arduino_STM32/):   
 [[img/DriversDownload.png|alt="Drivers Dialog"]]
